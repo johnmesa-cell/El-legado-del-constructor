@@ -1,0 +1,404 @@
+{
+  "minecraft": {
+    "version": "1.20.1",
+    "modLoaders": [
+      {
+        "id": "fabric-0.19.3",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "El Legado del Constructor — Servidor",
+  "version": "",
+  "author": "",
+  "overrides": "overrides",
+  "files": [
+    {
+      "projectID": 897116,
+      "fileID": 7110920,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 256717,
+      "fileID": 5278537,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 291874,
+      "fileID": 8246703,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 495476,
+      "fileID": 6918566,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 274259,
+      "fileID": 4882498,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 667299,
+      "fileID": 6336639,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 388172,
+      "fileID": 8285786,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 634062,
+      "fileID": 8675970,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 629153,
+      "fileID": 8207352,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 656977,
+      "fileID": 8381644,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 363569,
+      "fileID": 7317638,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 624165,
+      "fileID": 7286603,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 312359,
+      "fileID": 8363569,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 348521,
+      "fileID": 5729104,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1514967,
+      "fileID": 8323596,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 615351,
+      "fileID": 6560418,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 549404,
+      "fileID": 8109962,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 308769,
+      "fileID": 8439967,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 263420,
+      "fileID": 8449809,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 499980,
+      "fileID": 8261415,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 533382,
+      "fileID": 8299764,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 276951,
+      "fileID": 5503514,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 378646,
+      "fileID": 7618793,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 632624,
+      "fileID": 7628972,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1337167,
+      "fileID": 8419670,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 502372,
+      "fileID": 7304035,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 967466,
+      "fileID": 8298673,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 560441,
+      "fileID": 7472634,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 412082,
+      "fileID": 7884612,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 500525,
+      "fileID": 8404823,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 993166,
+      "fileID": 8673045,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 306612,
+      "fileID": 8443275,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 400933,
+      "fileID": 7256226,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 245755,
+      "fileID": 7682268,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 809311,
+      "fileID": 7554172,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 901350,
+      "fileID": 5193816,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 896746,
+      "fileID": 8657395,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1062363,
+      "fileID": 5988123,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 571035,
+      "fileID": 6116943,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 964608,
+      "fileID": 8385812,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 964817,
+      "fileID": 8345182,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 419699,
+      "fileID": 5137936,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 959431,
+      "fileID": 5015922,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 955399,
+      "fileID": 5787838,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1165678,
+      "fileID": 6323926,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 565956,
+      "fileID": 6290449,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 532730,
+      "fileID": 4601231,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1090999,
+      "fileID": 8340333,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1112347,
+      "fileID": 6606911,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 359540,
+      "fileID": 7255678,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 220318,
+      "fileID": 6364066,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 352039,
+      "fileID": 6494425,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 854949,
+      "fileID": 8693757,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 547434,
+      "fileID": 7260491,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 549225,
+      "fileID": 7573737,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1119394,
+      "fileID": 7317444,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 421649,
+      "fileID": 5769972,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 817666,
+      "fileID": 5193464,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 373591,
+      "fileID": 4769064,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1340197,
+      "fileID": 8346560,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 317780,
+      "fileID": 8449909,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 453925,
+      "fileID": 7308361,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 891880,
+      "fileID": 5944710,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 682566,
+      "fileID": 5242481,
+      "required": true,
+      "isLocked": false
+    }
+  ],
+  "image": "profileImage/El Legado del Constructor.png"
+}
